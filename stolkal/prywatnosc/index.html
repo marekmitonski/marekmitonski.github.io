@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polityka prywatności – Privacy Policy – StolKal</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #f6f5f2; color: #222b33; font: 18px/1.65 system-ui, sans-serif; }
+main { max-width: 700px; margin: 0 auto; padding: 20px 20px 56px; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 8px; }
+nav a { display: flex; align-items: center; min-height: 44px; padding: 0 14px; border: 2px solid #b9c3cc; color: inherit; text-decoration: none; font-size: 16px; }
+nav a[aria-current] { background: #1f6bd6; border-color: #1f6bd6; color: #fff; font-weight: 700; }
+a:focus-visible { outline: 3px solid #1f6bd6; outline-offset: 3px; }
+h1 { font-size: clamp(28px, 6vw, 38px); line-height: 1.2; margin: 24px 0 12px; }
+h2 { font-size: 21px; line-height: 1.3; margin: 28px 0 6px; }
+p { margin: 0 0 14px; }
+section a, .home { color: #1f6bd6; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+<a class="home" href="https://play.google.com/store/apps/details?id=appinventor.ai_marekmitonski.StolKal">StolKal</a>
+<nav>
+  <a href="#pl" lang="pl">Polski</a>
+  <a href="#en" lang="en">English</a>
+</nav>
+<section id="pl" lang="pl">
+  <h1>Polityka prywatności</h1>
+  <p>Obowiązuje od 28 grudnia 2026 r. Dotyczy aplikacji StolKal na Androida (appinventor.ai_marekmitonski.StolKal).</p>
+  <h2>Jakie dane są zbierane</h2>
+  <p>Autor aplikacji nie zbiera żadnych danych osobowych, a aplikacja nie wymaga konta. Aplikacja pokazuje reklamy Google AdMob. Biblioteka reklam Google może zbierać i udostępniać: adres IP (wynika z niego przybliżona lokalizacja), identyfikator reklamowy i inne identyfikatory urządzenia, informacje o korzystaniu z aplikacji i reklam oraz dane diagnostyczne. Służą one do wyświetlania reklam, statystyk i ochrony przed oszustwami. Dane są szyfrowane podczas przesyłania. Więcej: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
+  <h2>Twoja zgoda</h2>
+  <p>W Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii aplikacja pyta o zgodę przed pokazaniem reklam. Wybór można zmienić w aplikacji: „Informacje o programie”, „Zgoda na reklamy”. Identyfikator reklamowy można usunąć w ustawieniach Androida.</p>
+  <h2>Co zapisuje się w telefonie</h2>
+  <p>Wpisane wymiary, ustawienia i historia obliczeń zapisują się tylko w pamięci telefonu. Czujniki ruchu służą wyłącznie poziomicy i kątomierzowi, a ich odczyty nie są zapisywane ani wysyłane. Jeśli masz włączoną kopię zapasową Androida, system może dołączyć zapisane dane do Twojej kopii na koncie Google. Autor aplikacji nie ma do niej dostępu.</p>
+  <h2>Udostępnianie wyników</h2>
+  <p>Wyniki obliczeń trafiają do innej aplikacji tylko wtedy, gdy sam je udostępnisz.</p>
+  <h2>Jak usunąć dane</h2>
+  <p>Odinstalowanie aplikacji usuwa zapisane dane z telefonu. Kopią zapasową zarządzasz w ustawieniach swojego konta Google.</p>
+  <h2>Wiek</h2>
+  <p>Aplikacja jest przeznaczona dla osób dorosłych.</p>
+  <h2>Kontakt</h2>
+  <p>Pytania o prywatność: <a href="mailto:marekmitonski@gmail.com">marekmitonski@gmail.com</a></p>
+</section>
+<section id="en" lang="en">
+  <h1>Privacy Policy</h1>
+  <p>Effective December 28, 2026. Applies to StolKal for Android (appinventor.ai_marekmitonski.StolKal).</p>
+  <h2>What data is collected</h2>
+  <p>The developer does not collect any personal data and the app requires no account. The app shows Google AdMob ads. The Google ads library may collect and share: your IP address (which reveals approximate location), the advertising ID and other device identifiers, information about how you use the app and ads, and diagnostic data. This data is used to show ads, for statistics and for fraud prevention. It is encrypted in transit. More: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
+  <h2>Your consent</h2>
+  <p>In the European Economic Area, the United Kingdom and Switzerland the app asks for your consent before showing ads. You can change your choice in the app: “About”, “Ad consent”. You can delete the advertising ID in Android settings.</p>
+  <h2>What is stored on your phone</h2>
+  <p>The dimensions you enter, your settings and your calculation history are stored only on your phone. Motion sensors are used only by the level and the protractor; their readings are neither stored nor sent. If Android backup is on, the system may include the stored data in your Google Account backup; the developer has no access to it.</p>
+  <h2>Sharing results</h2>
+  <p>Your results go to another app only when you share them yourself.</p>
+  <h2>How to delete your data</h2>
+  <p>Uninstalling the app deletes the stored data from your phone. You can manage backups in your Google Account settings.</p>
+  <h2>Age</h2>
+  <p>The app is intended for adults.</p>
+  <h2>Contact</h2>
+  <p>Privacy questions: <a href="mailto:marekmitonski@gmail.com">marekmitonski@gmail.com</a></p>
+</section>
+</main>
+<script>
+// bez skryptu widać wszystkie języki po kolei; ze skryptem jeden, wybrany w adresie (#de) albo w przeglądarce
+const ids = [...document.querySelectorAll('section')].map((s) => s.id)
+function show() {
+  const want = location.hash.slice(1) || (navigator.language || 'pl').slice(0, 2)
+  const id = ids.includes(want) ? want : 'en'
+  for (const s of document.querySelectorAll('section')) s.hidden = s.id !== id
+  for (const a of document.querySelectorAll('nav a')) a.hash === '#' + id ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')
+  document.documentElement.lang = id
+  scrollTo(0, 0)
+}
+addEventListener('hashchange', show)
+show()
+</script>
+</body>
+</html>
